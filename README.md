@@ -22,20 +22,18 @@ TeamUp is an intuitive web platform designed to help individuals form teams for 
 
 ## 📁 Project Structure
 
-teamup/
-├── public/
-├── src/
-│ ├── assets/
-│ ├── components/
-│ │ ├── BackgroundAnimation.tsx
-│ │ └── DeveloperCard.tsx
-│ ├── pages/
-│ ├── App.tsx
-│ └── main.tsx
-├── tailwind.config.ts
-├── tsconfig.json
-├── vite.config.ts
-└── README.md
+```text
+TeamUp/
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   ├── package.json
+│   └── vite.config.ts
+├── backend/
+│   └── package.json
+├── IMPLEMENTATION_PLAN.md
+└── netlify.toml
+```
 
 ## 📸 Screenshots
 
@@ -45,15 +43,16 @@ teamup/
 
 ## 🧑‍💻 Getting Started
 
-1. **Clone the repo**
-   ```bash
-   git clone https://github.com/your-username/teamup.git
-   cd teamup
-2. **Install dependencies**
-   npm install --legacy-peer-deps
-   
-4. **Run the development server**
-   npm run dev
+From the repository root, run the frontend locally.
+
+```sh
+cd frontend
+npm ci --legacy-peer-deps
+npm run dev
+```
+
+Open `http://localhost:8080`. On Windows, use `npm.cmd` if PowerShell blocks `npm`.
+The backend currently has a package manifest. Follow [the implementation plan](IMPLEMENTATION_PLAN.md) for the API setup.
 
 ## 📌 Use Cases
 
